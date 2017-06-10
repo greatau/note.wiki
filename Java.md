@@ -1,7 +1,7 @@
 Welcome to the note wiki!
 1. String,String.valueOf,toString
 
-(1)String
+(1)String  
 只能是强转原本就是字符串的东西，如果原本不是字符串的话，那么就会报错。
 
 Boolean boolean1 = true;         
