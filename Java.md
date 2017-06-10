@@ -16,7 +16,8 @@ String str5 = String.valueOf(boolean1);//正常
 Object obj = getObject();  
 Syystem.out.println(obj.toString());  
 
- 就如这上面的代码表示的一样，如果obj不为空，那么就能正常编译，那么如果obj取出来为空的话，那么就会报出空指针异常的。
+ 就如这上面的代码表示的一样，如果obj不为空，那么就能正常编译，那么如果obj取出来为空的话，那么就会报出空指针异常的。  
+
 (3)String.valueOf
 
 这个方法是静态的，直接通过String调用.
